@@ -1,0 +1,25 @@
+body{
+    font-family:Arial;
+    text-align:center;
+    background-color:lightblue;
+}
+h1{
+    color:blue;
+}
+.box{
+    background-color:white;
+    padding:20px;
+    margin:50px;
+    border-radius:10px;
+
+}
+h2{
+    color:green;
+
+}
+hr{
+    border:1px solid black;
+    width:80%;
+    margin:50px auto;
+
+}
